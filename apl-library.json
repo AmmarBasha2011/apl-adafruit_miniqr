@@ -1,0 +1,20 @@
+{
+  "name": "adafruit_miniqr",
+  "package": "adafruit-circuitpython-miniqr",
+  "version": "1.0.0",
+  "title": "مكتبة adafruit_miniqr للغة APL",
+  "description": "مكتبة adafruit_miniqr للغة APL. كلمات عربية للغة APL تلف حزمة adafruit_miniqr.",
+  "entry": "adafruit_miniqr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "adafruit-circuitpython-miniqr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "adafruit_miniqr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-adafruit_miniqr"
+}
