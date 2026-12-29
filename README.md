@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة adafruit_miniqr للغة APL
 
 مكتبة adafruit_miniqr للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `adafruit_miniqr`.
